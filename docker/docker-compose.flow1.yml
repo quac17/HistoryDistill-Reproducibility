@@ -1,0 +1,104 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: historical-kg-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-history}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-history_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-history_kg}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - historical_kg_postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-history} -d ${POSTGRES_DB:-history_kg}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  neo4j:
+    image: neo4j:5
+    container_name: historical-kg-neo4j
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-history_dev}
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 512m
+    ports:
+      - "${NEO4J_HTTP_PORT:-7474}:7474"
+      - "${NEO4J_BOLT_PORT:-7687}:7687"
+    volumes:
+      - historical_kg_neo4j:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u ${NEO4J_USER:-neo4j} -p ${NEO4J_PASSWORD:-history_dev} 'RETURN 1'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  flow1-api:
+    build:
+      context: .
+      dockerfile: Dockerfile.flow1
+    image: historydistill-flow1:latest
+    container_name: historical-kg-flow1-api
+    env_file:
+      - .env
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      NEO4J_HOST: neo4j
+      NEO4J_BOLT_PORT: "7687"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_HUB_OFFLINE: "1"
+      GOOGLE_APPLICATION_CREDENTIALS: /gcp-gcloud/application_default_credentials.json
+    ports:
+      - "${FLOW1_API_PORT:-8000}:8000"
+    volumes:
+      - ./models:/app/models:ro
+      - ./data:/app/data
+      - ${GCLOUD_ADC_DIR:-${APPDATA}/gcloud}:/gcp-gcloud:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      neo4j:
+        condition: service_healthy
+
+  flow1-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.flow1
+    image: historydistill-flow1:latest
+    container_name: historical-kg-flow1-worker
+    profiles: ["batch"]
+    env_file:
+      - .env
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      NEO4J_HOST: neo4j
+      NEO4J_BOLT_PORT: "7687"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_HUB_OFFLINE: "1"
+      GOOGLE_APPLICATION_CREDENTIALS: /gcp-gcloud/application_default_credentials.json
+    volumes:
+      - ./models:/app/models:ro
+      - ./data:/app/data
+      - ${GCLOUD_ADC_DIR:-${APPDATA}/gcloud}:/gcp-gcloud:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      neo4j:
+        condition: service_healthy
+    entrypoint: ["python", "-u", "scripts/run_flow1_ingest.py"]
+    command:
+      - "--input"
+      - "data/gold/splits_v10_al/extract/test.jsonl"
+      - "--limit"
+      - "5"
+      - "--extractor"
+      - "phobert"
+      - "--out"
+      - "data/eval/flow1_docker_phobert_report.json"
+
+volumes:
+  historical_kg_postgres:
+  historical_kg_neo4j:

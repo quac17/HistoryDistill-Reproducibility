@@ -1,0 +1,920 @@
+{
+  "ganzhi_stems": [
+    "Giáp",
+    "Ất",
+    "Bính",
+    "Đinh",
+    "Mậu",
+    "Kỷ",
+    "Canh",
+    "Tân",
+    "Nhâm",
+    "Quý"
+  ],
+  "ganzhi_branches": [
+    "Tý",
+    "Sửu",
+    "Dần",
+    "Mão",
+    "Thìn",
+    "Tỵ",
+    "Ngọ",
+    "Mùi",
+    "Thân",
+    "Dậu",
+    "Tuất",
+    "Hợi"
+  ],
+  "eras": [
+    {
+      "era_id": "ERA0001",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Nhân Tông",
+      "era_name": "Trọng Hưng",
+      "start_year_solar": 1285,
+      "end_year_solar": 1293
+    },
+    {
+      "era_id": "ERA0002",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tổ",
+      "era_name": "Thuận Thiên",
+      "start_year_solar": 1010,
+      "end_year_solar": 1028
+    },
+    {
+      "era_id": "ERA0003",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tông",
+      "era_name": "Thiên Thành",
+      "start_year_solar": 1028,
+      "end_year_solar": 1034
+    },
+    {
+      "era_id": "ERA0004",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tông",
+      "era_name": "Thông Thụy",
+      "start_year_solar": 1034,
+      "end_year_solar": 1039
+    },
+    {
+      "era_id": "ERA0005",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tông",
+      "era_name": "Càn Phù Hữu Đạo",
+      "start_year_solar": 1039,
+      "end_year_solar": 1042
+    },
+    {
+      "era_id": "ERA0006",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tông",
+      "era_name": "Minh Đạo",
+      "start_year_solar": 1042,
+      "end_year_solar": 1044
+    },
+    {
+      "era_id": "ERA0007",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tông",
+      "era_name": "Thiên Cảm Thánh Vũ",
+      "start_year_solar": 1044,
+      "end_year_solar": 1049
+    },
+    {
+      "era_id": "ERA0008",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thái Tông",
+      "era_name": "Sùng Hưng Đại Bảo",
+      "start_year_solar": 1049,
+      "end_year_solar": 1054
+    },
+    {
+      "era_id": "ERA0009",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thánh Tông",
+      "era_name": "Long Thụy Thái Bình",
+      "start_year_solar": 1054,
+      "end_year_solar": 1058
+    },
+    {
+      "era_id": "ERA0010",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thánh Tông",
+      "era_name": "Chương Thánh Gia Khánh",
+      "start_year_solar": 1059,
+      "end_year_solar": 1065
+    },
+    {
+      "era_id": "ERA0011",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thánh Tông",
+      "era_name": "Long Chương Thiên Tự",
+      "start_year_solar": 1066,
+      "end_year_solar": 1068
+    },
+    {
+      "era_id": "ERA0012",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thánh Tông",
+      "era_name": "Thiên Huống Bảo Tượng",
+      "start_year_solar": 1068,
+      "end_year_solar": 1069
+    },
+    {
+      "era_id": "ERA0013",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thánh Tông",
+      "era_name": "Thần Vũ",
+      "start_year_solar": 1069,
+      "end_year_solar": 1072
+    },
+    {
+      "era_id": "ERA0014",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Thái Ninh",
+      "start_year_solar": 1072,
+      "end_year_solar": 1076
+    },
+    {
+      "era_id": "ERA0015",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Anh Vũ Chiêu Thắng",
+      "start_year_solar": 1076,
+      "end_year_solar": 1084
+    },
+    {
+      "era_id": "ERA0016",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Quảng Hựu",
+      "start_year_solar": 1085,
+      "end_year_solar": 1092
+    },
+    {
+      "era_id": "ERA0017",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Hội Phong",
+      "start_year_solar": 1092,
+      "end_year_solar": 1100
+    },
+    {
+      "era_id": "ERA0018",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Long Phù",
+      "start_year_solar": 1101,
+      "end_year_solar": 1109
+    },
+    {
+      "era_id": "ERA0019",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Hội Tường Đại Khánh",
+      "start_year_solar": 1110,
+      "end_year_solar": 1119
+    },
+    {
+      "era_id": "ERA0020",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Thiên Phù Duệ Vũ",
+      "start_year_solar": 1120,
+      "end_year_solar": 1126
+    },
+    {
+      "era_id": "ERA0021",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Nhân Tông",
+      "era_name": "Thiên Phù Khánh Thọ",
+      "start_year_solar": 1127,
+      "end_year_solar": 1127
+    },
+    {
+      "era_id": "ERA0022",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thần Tông",
+      "era_name": "Thiên Thuận",
+      "start_year_solar": 1128,
+      "end_year_solar": 1132
+    },
+    {
+      "era_id": "ERA0023",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Thần Tông",
+      "era_name": "Thiên Chương Bảo Tự",
+      "start_year_solar": 1133,
+      "end_year_solar": 1138
+    },
+    {
+      "era_id": "ERA0024",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Anh Tông",
+      "era_name": "Thiệu Minh",
+      "start_year_solar": 1138,
+      "end_year_solar": 1140
+    },
+    {
+      "era_id": "ERA0025",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Anh Tông",
+      "era_name": "Đại Định",
+      "start_year_solar": 1140,
+      "end_year_solar": 1162
+    },
+    {
+      "era_id": "ERA0026",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Anh Tông",
+      "era_name": "Chính Long Bảo Ứng",
+      "start_year_solar": 1163,
+      "end_year_solar": 1174
+    },
+    {
+      "era_id": "ERA0027",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Anh Tông",
+      "era_name": "Thiên Cảm Chí Bảo",
+      "start_year_solar": 1174,
+      "end_year_solar": 1175
+    },
+    {
+      "era_id": "ERA0028",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Cao Tông",
+      "era_name": "Trinh Phù",
+      "start_year_solar": 1176,
+      "end_year_solar": 1186
+    },
+    {
+      "era_id": "ERA0029",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Cao Tông",
+      "era_name": "Thiên Tư Gia Thụy",
+      "start_year_solar": 1186,
+      "end_year_solar": 1202
+    },
+    {
+      "era_id": "ERA0030",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Cao Tông",
+      "era_name": "Thiên Gia Bảo Hựu",
+      "start_year_solar": 1202,
+      "end_year_solar": 1205
+    },
+    {
+      "era_id": "ERA0031",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Cao Tông",
+      "era_name": "Trị Bình Long Ứng",
+      "start_year_solar": 1205,
+      "end_year_solar": 1210
+    },
+    {
+      "era_id": "ERA0032",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Huệ Tông",
+      "era_name": "Kiến Gia",
+      "start_year_solar": 1211,
+      "end_year_solar": 1224
+    },
+    {
+      "era_id": "ERA0033",
+      "dynasty_name": "Nhà Lý",
+      "king_name": "Lý Chiêu Hoàng",
+      "era_name": "Thiên Chương Hữu Đạo",
+      "start_year_solar": 1224,
+      "end_year_solar": 1225
+    },
+    {
+      "era_id": "ERA0034",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thái Tông",
+      "era_name": "Kiến Trung",
+      "start_year_solar": 1225,
+      "end_year_solar": 1232
+    },
+    {
+      "era_id": "ERA0035",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thái Tông",
+      "era_name": "Thiên Ứng Chính Bình",
+      "start_year_solar": 1232,
+      "end_year_solar": 1251
+    },
+    {
+      "era_id": "ERA0036",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thái Tông",
+      "era_name": "Nguyên Phong",
+      "start_year_solar": 1251,
+      "end_year_solar": 1258
+    },
+    {
+      "era_id": "ERA0037",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thánh Tông",
+      "era_name": "Thiệu Long",
+      "start_year_solar": 1258,
+      "end_year_solar": 1272
+    },
+    {
+      "era_id": "ERA0038",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thánh Tông",
+      "era_name": "Bảo Phù",
+      "start_year_solar": 1273,
+      "end_year_solar": 1278
+    },
+    {
+      "era_id": "ERA0039",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Nhân Tông",
+      "era_name": "Thiệu Bảo",
+      "start_year_solar": 1279,
+      "end_year_solar": 1285
+    },
+    {
+      "era_id": "ERA0040",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Anh Tông",
+      "era_name": "Hưng Long",
+      "start_year_solar": 1293,
+      "end_year_solar": 1314
+    },
+    {
+      "era_id": "ERA0041",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Minh Tông",
+      "era_name": "Đại Khánh",
+      "start_year_solar": 1314,
+      "end_year_solar": 1323
+    },
+    {
+      "era_id": "ERA0042",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Minh Tông",
+      "era_name": "Khai Thái",
+      "start_year_solar": 1324,
+      "end_year_solar": 1329
+    },
+    {
+      "era_id": "ERA0043",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Hiến Tông",
+      "era_name": "Khai Hựu",
+      "start_year_solar": 1329,
+      "end_year_solar": 1341
+    },
+    {
+      "era_id": "ERA0044",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Dụ Tông",
+      "era_name": "Thiệu Phong",
+      "start_year_solar": 1341,
+      "end_year_solar": 1357
+    },
+    {
+      "era_id": "ERA0045",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Dụ Tông",
+      "era_name": "Đại Trị",
+      "start_year_solar": 1358,
+      "end_year_solar": 1369
+    },
+    {
+      "era_id": "ERA0046",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Dương Nhật Lễ",
+      "era_name": "Đại Định",
+      "start_year_solar": 1369,
+      "end_year_solar": 1370
+    },
+    {
+      "era_id": "ERA0047",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Nghệ Tông",
+      "era_name": "Thiệu Khánh",
+      "start_year_solar": 1370,
+      "end_year_solar": 1372
+    },
+    {
+      "era_id": "ERA0048",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Duệ Tông",
+      "era_name": "Long Khánh",
+      "start_year_solar": 1372,
+      "end_year_solar": 1377
+    },
+    {
+      "era_id": "ERA0049",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Phế Đế",
+      "era_name": "Xương Phù",
+      "start_year_solar": 1377,
+      "end_year_solar": 1388
+    },
+    {
+      "era_id": "ERA0050",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thuận Tông",
+      "era_name": "Quang Thái",
+      "start_year_solar": 1388,
+      "end_year_solar": 1398
+    },
+    {
+      "era_id": "ERA0051",
+      "dynasty_name": "Nhà Trần",
+      "king_name": "Trần Thiếu Đế",
+      "era_name": "Kiến Tân",
+      "start_year_solar": 1398,
+      "end_year_solar": 1400
+    },
+    {
+      "era_id": "ERA0052",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Thái Tổ",
+      "era_name": "Thuận Thiên",
+      "start_year_solar": 1428,
+      "end_year_solar": 1433
+    },
+    {
+      "era_id": "ERA0053",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Thái Tông",
+      "era_name": "Thiệu Bình",
+      "start_year_solar": 1434,
+      "end_year_solar": 1439
+    },
+    {
+      "era_id": "ERA0054",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Thái Tông",
+      "era_name": "Đại Bảo",
+      "start_year_solar": 1440,
+      "end_year_solar": 1442
+    },
+    {
+      "era_id": "ERA0055",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Nhân Tông",
+      "era_name": "Đại Hòa",
+      "start_year_solar": 1443,
+      "end_year_solar": 1453
+    },
+    {
+      "era_id": "ERA0056",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Nhân Tông",
+      "era_name": "Diên Ninh",
+      "start_year_solar": 1454,
+      "end_year_solar": 1459
+    },
+    {
+      "era_id": "ERA0057",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Nghi Dân",
+      "era_name": "Thiên Hưng",
+      "start_year_solar": 1459,
+      "end_year_solar": 1460
+    },
+    {
+      "era_id": "ERA0058",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Thánh Tông",
+      "era_name": "Quang Thuận",
+      "start_year_solar": 1460,
+      "end_year_solar": 1469
+    },
+    {
+      "era_id": "ERA0059",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Thánh Tông",
+      "era_name": "Hồng Đức",
+      "start_year_solar": 1470,
+      "end_year_solar": 1497
+    },
+    {
+      "era_id": "ERA0060",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Hiến Tông",
+      "era_name": "Cảnh Thống",
+      "start_year_solar": 1498,
+      "end_year_solar": 1504
+    },
+    {
+      "era_id": "ERA0061",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Túc Tông",
+      "era_name": "Thái Trinh",
+      "start_year_solar": 1504,
+      "end_year_solar": 1504
+    },
+    {
+      "era_id": "ERA0062",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Uy Mục",
+      "era_name": "Đoan Khánh",
+      "start_year_solar": 1505,
+      "end_year_solar": 1509
+    },
+    {
+      "era_id": "ERA0063",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Tương Dực",
+      "era_name": "Hồng Thuận",
+      "start_year_solar": 1509,
+      "end_year_solar": 1516
+    },
+    {
+      "era_id": "ERA0064",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Chiêu Tông",
+      "era_name": "Quang Thiệu",
+      "start_year_solar": 1516,
+      "end_year_solar": 1522
+    },
+    {
+      "era_id": "ERA0065",
+      "dynasty_name": "Nhà Lê sơ",
+      "king_name": "Lê Cung Hoàng",
+      "era_name": "Thống Nguyên",
+      "start_year_solar": 1522,
+      "end_year_solar": 1527
+    },
+    {
+      "era_id": "ERA0066",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Thái Tổ",
+      "era_name": "Minh Đức",
+      "start_year_solar": 1527,
+      "end_year_solar": 1529
+    },
+    {
+      "era_id": "ERA0067",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Thái Tông",
+      "era_name": "Đại Chính",
+      "start_year_solar": 1530,
+      "end_year_solar": 1540
+    },
+    {
+      "era_id": "ERA0068",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Hiến Tông",
+      "era_name": "Quảng Hòa",
+      "start_year_solar": 1540,
+      "end_year_solar": 1546
+    },
+    {
+      "era_id": "ERA0069",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Tuyên Tông",
+      "era_name": "Vĩnh Định",
+      "start_year_solar": 1547,
+      "end_year_solar": 1547
+    },
+    {
+      "era_id": "ERA0070",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Tuyên Tông",
+      "era_name": "Cảnh Lịch",
+      "start_year_solar": 1548,
+      "end_year_solar": 1553
+    },
+    {
+      "era_id": "ERA0071",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Tuyên Tông",
+      "era_name": "Quang Bảo",
+      "start_year_solar": 1554,
+      "end_year_solar": 1561
+    },
+    {
+      "era_id": "ERA0072",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Mậu Hợp",
+      "era_name": "Thuần Phúc",
+      "start_year_solar": 1562,
+      "end_year_solar": 1565
+    },
+    {
+      "era_id": "ERA0073",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Mậu Hợp",
+      "era_name": "Sùng Khang",
+      "start_year_solar": 1566,
+      "end_year_solar": 1577
+    },
+    {
+      "era_id": "ERA0074",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Mậu Hợp",
+      "era_name": "Diên Thành",
+      "start_year_solar": 1578,
+      "end_year_solar": 1585
+    },
+    {
+      "era_id": "ERA0075",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Mậu Hợp",
+      "era_name": "Đoan Thái",
+      "start_year_solar": 1586,
+      "end_year_solar": 1587
+    },
+    {
+      "era_id": "ERA0076",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Mậu Hợp",
+      "era_name": "Hưng Trị",
+      "start_year_solar": 1588,
+      "end_year_solar": 1590
+    },
+    {
+      "era_id": "ERA0077",
+      "dynasty_name": "Nhà Mạc",
+      "king_name": "Mạc Mậu Hợp",
+      "era_name": "Hồng Ninh",
+      "start_year_solar": 1591,
+      "end_year_solar": 1592
+    },
+    {
+      "era_id": "ERA0078",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Trang Tông",
+      "era_name": "Nguyên Hòa",
+      "start_year_solar": 1533,
+      "end_year_solar": 1548
+    },
+    {
+      "era_id": "ERA0079",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Trung Tông",
+      "era_name": "Thuận Bình",
+      "start_year_solar": 1549,
+      "end_year_solar": 1556
+    },
+    {
+      "era_id": "ERA0080",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Anh Tông",
+      "era_name": "Thiên Hựu",
+      "start_year_solar": 1556,
+      "end_year_solar": 1557
+    },
+    {
+      "era_id": "ERA0081",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Anh Tông",
+      "era_name": "Chính Trị",
+      "start_year_solar": 1558,
+      "end_year_solar": 1571
+    },
+    {
+      "era_id": "ERA0082",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Anh Tông",
+      "era_name": "Hồng Phúc",
+      "start_year_solar": 1572,
+      "end_year_solar": 1573
+    },
+    {
+      "era_id": "ERA0083",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Thế Tông",
+      "era_name": "Gia Thái",
+      "start_year_solar": 1573,
+      "end_year_solar": 1577
+    },
+    {
+      "era_id": "ERA0084",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Thế Tông",
+      "era_name": "Quang Hưng",
+      "start_year_solar": 1578,
+      "end_year_solar": 1599
+    },
+    {
+      "era_id": "ERA0085",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Kính Tông",
+      "era_name": "Hoằng Định",
+      "start_year_solar": 1601,
+      "end_year_solar": 1619
+    },
+    {
+      "era_id": "ERA0086",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Thần Tông",
+      "era_name": "Vĩnh Tộ",
+      "start_year_solar": 1619,
+      "end_year_solar": 1629
+    },
+    {
+      "era_id": "ERA0087",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Hiển Tông",
+      "era_name": "Cảnh Hưng",
+      "start_year_solar": 1740,
+      "end_year_solar": 1786
+    },
+    {
+      "era_id": "ERA0088",
+      "dynasty_name": "Nhà Lê trung hưng",
+      "king_name": "Lê Mẫn Đế",
+      "era_name": "Chiêu Thống",
+      "start_year_solar": 1786,
+      "end_year_solar": 1788
+    },
+    {
+      "era_id": "ERA0089",
+      "dynasty_name": "Nhà Tây Sơn",
+      "king_name": "Nguyễn Huệ",
+      "era_name": "Quang Trung",
+      "start_year_solar": 1788,
+      "end_year_solar": 1792
+    },
+    {
+      "era_id": "ERA0090",
+      "dynasty_name": "Nhà Tây Sơn",
+      "king_name": "Nguyễn Quang Toản",
+      "era_name": "Cảnh Thịnh",
+      "start_year_solar": 1793,
+      "end_year_solar": 1801
+    },
+    {
+      "era_id": "ERA0091",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Thế Tổ",
+      "era_name": "Gia Long",
+      "start_year_solar": 1802,
+      "end_year_solar": 1819
+    },
+    {
+      "era_id": "ERA0092",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Thánh Tổ",
+      "era_name": "Minh Mạng",
+      "start_year_solar": 1820,
+      "end_year_solar": 1840
+    },
+    {
+      "era_id": "ERA0093",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Hiến Tổ",
+      "era_name": "Thiệu Trị",
+      "start_year_solar": 1841,
+      "end_year_solar": 1847
+    },
+    {
+      "era_id": "ERA0094",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Dực Tông",
+      "era_name": "Tự Đức",
+      "start_year_solar": 1848,
+      "end_year_solar": 1883
+    },
+    {
+      "era_id": "ERA0095",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Cung Tông",
+      "era_name": "Dục Đức",
+      "start_year_solar": 1883,
+      "end_year_solar": 1883
+    },
+    {
+      "era_id": "ERA0096",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Phúc Hồng Dật",
+      "era_name": "Hiệp Hòa",
+      "start_year_solar": 1883,
+      "end_year_solar": 1883
+    },
+    {
+      "era_id": "ERA0097",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Giản Tông",
+      "era_name": "Kiến Phúc",
+      "start_year_solar": 1883,
+      "end_year_solar": 1884
+    },
+    {
+      "era_id": "ERA0098",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Phúc Ưng Lịch",
+      "era_name": "Hàm Nghi",
+      "start_year_solar": 1885,
+      "end_year_solar": 1888
+    },
+    {
+      "era_id": "ERA0099",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Cảnh Tông",
+      "era_name": "Đồng Khánh",
+      "start_year_solar": 1886,
+      "end_year_solar": 1888
+    },
+    {
+      "era_id": "ERA0100",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Phúc Bửu Lân",
+      "era_name": "Thành Thái",
+      "start_year_solar": 1889,
+      "end_year_solar": 1907
+    },
+    {
+      "era_id": "ERA0101",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Phúc Vĩnh San",
+      "era_name": "Duy Tân",
+      "start_year_solar": 1907,
+      "end_year_solar": 1916
+    },
+    {
+      "era_id": "ERA0102",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Hoằng Tông",
+      "era_name": "Khải Định",
+      "start_year_solar": 1916,
+      "end_year_solar": 1925
+    },
+    {
+      "era_id": "ERA0103",
+      "dynasty_name": "Nhà Nguyễn",
+      "king_name": "Nguyễn Phúc Vĩnh Thụy",
+      "era_name": "Bảo Đại",
+      "start_year_solar": 1925,
+      "end_year_solar": 1945
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UNIT0001",
+      "raw_unit_name": "dặm",
+      "category": "LENGTH",
+      "si_unit": "m",
+      "conversion_factor": null,
+      "historical_context": "Các nguồn không thống nhất, khoảng 444 m đến 576 m. Không điền một hệ số."
+    },
+    {
+      "unit_id": "UNIT0002",
+      "raw_unit_name": "thước",
+      "category": "LENGTH",
+      "si_unit": "m",
+      "conversion_factor": null,
+      "historical_context": "Thước đo đất khác thước đo vải. Để trống cho đến khi có bối cảnh triều đại."
+    },
+    {
+      "unit_id": "UNIT0003",
+      "raw_unit_name": "vạn",
+      "category": "TROOP",
+      "si_unit": "person",
+      "conversion_factor": 10000,
+      "historical_context": "Cách đếm thập phân khi ngữ cảnh là quân số. 1 vạn = 10000."
+    },
+    {
+      "unit_id": "UNIT0004",
+      "raw_unit_name": "hộc",
+      "category": "VOLUME",
+      "si_unit": null,
+      "conversion_factor": null,
+      "historical_context": "Hộc thóc không đổi ra kilogam khi nguồn không nói cách đong."
+    },
+    {
+      "unit_id": "UNIT0005",
+      "raw_unit_name": "mẫu",
+      "category": "AREA",
+      "si_unit": null,
+      "conversion_factor": null,
+      "historical_context": "Mẫu công điền và mẫu tư khác nhau theo triều. Không điền một hệ số."
+    },
+    {
+      "unit_id": "UNIT0006",
+      "raw_unit_name": "lạng",
+      "category": "WEIGHT",
+      "si_unit": null,
+      "conversion_factor": null,
+      "historical_context": "Lạng thay đổi theo triều. Không điền một hệ số."
+    },
+    {
+      "unit_id": "UNIT0007",
+      "raw_unit_name": "lý",
+      "category": "LENGTH",
+      "si_unit": null,
+      "conversion_factor": null,
+      "historical_context": "Lý không đồng nhất với dặm. Không điền một hệ số."
+    },
+    {
+      "unit_id": "UNIT0008",
+      "raw_unit_name": "cân",
+      "category": "WEIGHT",
+      "si_unit": null,
+      "conversion_factor": null,
+      "historical_context": "Cân thay đổi theo triều. Không điền một hệ số."
+    }
+  ]
+}

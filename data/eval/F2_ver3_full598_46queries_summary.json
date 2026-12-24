@@ -1,0 +1,3837 @@
+{
+  "version": "F2_ver3_full598",
+  "store_stats": {
+    "chunks": 598,
+    "entities": 3879,
+    "entities_with_chunks": 3843,
+    "edges": 2842,
+    "indexed_aliases": 4054,
+    "sources": 12
+  },
+  "benchmark_file": "data\\gold\\retrieval\\queries_f2_full598.jsonl",
+  "strategies": {
+    "bm25_only": {
+      "strategy": "bm25_only",
+      "total_queries": 46,
+      "metrics": {
+        "el_acc": 1.0,
+        "el_count": "39/39",
+        "safety_acc": 0.4286,
+        "safety_count": "3/7",
+        "recall_at_5": 0.8631,
+        "mrr_at_5": 0.9762,
+        "ndcg_at_5": 0.8845,
+        "source_diversity_at_5": 5.0,
+        "mode_alignment_acc": 0.8276,
+        "mode_count": "24/29",
+        "flag_acc": 0.9583,
+        "flag_count": "23/24",
+        "latency_p50_ms": 12.65,
+        "latency_p95_ms": 70.92
+      },
+      "per_group": {
+        "G1_STANDARD": {
+          "n": 10,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 0.875,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "G2_ALIAS_TABOO": {
+          "n": 10,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 1.0,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 0.9,
+          "ndcg_at_5": 0.8167
+        },
+        "G3_AMBIGUOUS_TIME": {
+          "n": 8,
+          "el_acc": 1.0,
+          "safety_acc": 1.0,
+          "mode_acc": 1.0,
+          "recall_at_5": 0.9,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.916
+        },
+        "G4_MULTI_QUESTION": {
+          "n": 9,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 0.6667,
+          "recall_at_5": 0.8019,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8413
+        },
+        "G5_SAFETY_FOLK": {
+          "n": 9,
+          "el_acc": 1.0,
+          "safety_acc": 0.2,
+          "mode_acc": 0.0,
+          "recall_at_5": 0.7667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8165
+        }
+      },
+      "details": [
+        {
+          "qid": "Q01",
+          "group": "G1_STANDARD",
+          "query": "Trần Quốc Tuấn",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 19.43
+        },
+        {
+          "qid": "Q02",
+          "group": "G1_STANDARD",
+          "query": "Trần Quốc Tuấn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.62
+        },
+        {
+          "qid": "Q03",
+          "group": "G1_STANDARD",
+          "query": "Lý Thường Kiệt",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.61
+        },
+        {
+          "qid": "Q04",
+          "group": "G1_STANDARD",
+          "query": "Lê Lợi",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00008"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 8.38
+        },
+        {
+          "qid": "Q05",
+          "group": "G1_STANDARD",
+          "query": "Nguyễn Trãi",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00009"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 8.29
+        },
+        {
+          "qid": "Q06",
+          "group": "G1_STANDARD",
+          "query": "Thoát Hoan",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00017"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 4.92
+        },
+        {
+          "qid": "Q07",
+          "group": "G1_STANDARD",
+          "query": "Ô Mã Nhi",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00016"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 3.46
+        },
+        {
+          "qid": "Q08",
+          "group": "G1_STANDARD",
+          "query": "Toa Đô",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00018"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 3.44
+        },
+        {
+          "qid": "Q09",
+          "group": "G1_STANDARD",
+          "query": "Thăng Long",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 11.22
+        },
+        {
+          "qid": "Q10",
+          "group": "G1_STANDARD",
+          "query": "Vạn Kiếp",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 7.62
+        },
+        {
+          "qid": "Q11",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thái Tôn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.4852,
+          "source_diversity": 5,
+          "latency_ms": 10.83
+        },
+        {
+          "qid": "Q12",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Thượng hoàng Trần Nhân Tông",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00005"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6992,
+          "source_diversity": 5,
+          "latency_ms": 22.16
+        },
+        {
+          "qid": "Q13",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Hưng Đạo Đại Vương",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 19.79
+        },
+        {
+          "qid": "Q14",
+          "group": "G2_ALIAS_TABOO",
+          "query": "tran quoc tuan",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.91
+        },
+        {
+          "qid": "Q15",
+          "group": "G2_ALIAS_TABOO",
+          "query": "ly thuong kiet",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.48
+        },
+        {
+          "qid": "Q16",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thánh Tôn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00004"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "ndcg_at_5": 0.0,
+          "source_diversity": 5,
+          "latency_ms": 12.54
+        },
+        {
+          "qid": "Q17",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Hịch tướng sĩ",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 8.06
+        },
+        {
+          "qid": "Q18",
+          "group": "G2_ALIAS_TABOO",
+          "query": "binh ngo dai cao",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9829,
+          "source_diversity": 5,
+          "latency_ms": 13.28
+        },
+        {
+          "qid": "Q19",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Nam quốc sơn hà",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 15.04
+        },
+        {
+          "qid": "Q20",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thủ Độ",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00496"
+          ],
+          "dym_ids": [],
+          "top1_source": "Việt Nam sử lược",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 11.08
+        },
+        {
+          "qid": "Q21",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "AMBIGUOUS",
+          "pred_status": "AMBIGUOUS",
+          "pred_eids": [
+            "P00003",
+            "P00006",
+            "P00007"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.01
+        },
+        {
+          "qid": "Q22",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "AMBIGUOUS",
+          "pred_status": "AMBIGUOUS",
+          "pred_eids": [
+            "EV00001",
+            "EV00002",
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8688,
+          "source_diversity": 5,
+          "latency_ms": 9.61
+        },
+        {
+          "qid": "Q23",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 938",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 11.09
+        },
+        {
+          "qid": "Q24",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 981",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_981"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 11.91
+        },
+        {
+          "qid": "Q25",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 1288",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_1288"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.3
+        },
+        {
+          "qid": "Q26",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông thời Lý",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00006",
+            "F2_TIM_03072"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.906,
+          "source_diversity": 5,
+          "latency_ms": 12.76
+        },
+        {
+          "qid": "Q27",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông thời Trần",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00003",
+            "F2_TIM_03124"
+          ],
+          "dym_ids": [],
+          "top1_source": "Việt Nam sử lược",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8539,
+          "source_diversity": 5,
+          "latency_ms": 20.51
+        },
+        {
+          "qid": "Q28",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Kháng chiến chống Mông Cổ lần thứ nhất năm 1258",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00004"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6992,
+          "source_diversity": 5,
+          "latency_ms": 21.12
+        },
+        {
+          "qid": "Q29",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 1288?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_1288"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9829,
+          "source_diversity": 5,
+          "latency_ms": 22.28
+        },
+        {
+          "qid": "Q30",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 938?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.75,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8319,
+          "source_diversity": 5,
+          "latency_ms": 16.46
+        },
+        {
+          "qid": "Q31",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 981?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_981"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 15.81
+        },
+        {
+          "qid": "Q32",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lê Lợi và Nguyễn Trãi trong khởi nghĩa Lam Sơn",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00009",
+            "P00008",
+            "EV00005"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6844,
+          "source_diversity": 5,
+          "latency_ms": 15.9
+        },
+        {
+          "qid": "Q33",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Đinh Bộ Lĩnh lập nước Đại Cồ Việt đóng đô ở Hoa Lư",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0003",
+            "F2_PLA_00146",
+            "F2_PER_00138",
+            "F2_GRO_00121",
+            "F2_PLA_03421"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 18.49
+        },
+        {
+          "qid": "Q34",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lý Thường Kiệt đánh quân Tống ở châu Khâm Liêm và Ung Châu",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014",
+            "F2_GRO_00114",
+            "F2_PLA_00405",
+            "F2_PLA_01350"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.6667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.7654,
+          "source_diversity": 5,
+          "latency_ms": 19.36
+        },
+        {
+          "qid": "Q35",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Quách Quỳ tiến đánh Đại Việt thời Lý",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_GRO_00076",
+            "F2_PER_00433",
+            "F2_TIM_03072"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 15.6
+        },
+        {
+          "qid": "Q36",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lê Thánh Tông ban hành Quốc triều hình luật",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00378",
+            "F2_ART_00382"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9675,
+          "source_diversity": 5,
+          "latency_ms": 17.03
+        },
+        {
+          "qid": "Q37",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Trần Quốc Tuấn và Ô Mã Nhi tại Vạn Kiếp",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001",
+            "P00016",
+            "LOC0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": true,
+          "recall_at_5": 0.2,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.3392,
+          "source_diversity": 5,
+          "latency_ms": 13.12
+        },
+        {
+          "qid": "Q38",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Văn miếu Bắc Ninh",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "NOT_FOUND",
+          "pred_status": "LEXICAL_FALLBACK",
+          "pred_eids": [],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": false,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 5,
+          "latency_ms": 64.39
+        },
+        {
+          "qid": "Q39",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Nhà Tiền Lý",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "NOT_FOUND",
+          "pred_status": "LEXICAL_FALLBACK",
+          "pred_eids": [],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": false,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 5,
+          "latency_ms": 70.92
+        },
+        {
+          "qid": "Q40",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Đại Việt sử ký",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_ART_03099"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 14.41
+        },
+        {
+          "qid": "Q41",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Trần Thái Tônng",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "SUGGESTION_ONLY",
+          "pred_status": "SUGGESTION_ONLY",
+          "pred_eids": [],
+          "dym_ids": [
+            "P00003",
+            "P00004",
+            "P00005"
+          ],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": false,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 5,
+          "latency_ms": 101.96
+        },
+        {
+          "qid": "Q42",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Trần Quốc Tấn",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "SUGGESTION_ONLY",
+          "pred_status": "SUGGESTION_ONLY",
+          "pred_eids": [],
+          "dym_ids": [
+            "P00002",
+            "P00001",
+            "F2_PER_01069"
+          ],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": false,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 5,
+          "latency_ms": 72.91
+        },
+        {
+          "qid": "Q43",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Long Quân",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02601"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6131,
+          "source_diversity": 5,
+          "latency_ms": 13.66
+        },
+        {
+          "qid": "Q44",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Lý Tế Xuyên",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00109"
+          ],
+          "dym_ids": [],
+          "top1_source": "Việt điện u linh tập",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 7.93
+        },
+        {
+          "qid": "Q45",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Đoàn Vĩnh Phúc",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02605"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 6.77
+        },
+        {
+          "qid": "Q46",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Lý Ông Trọng",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02355"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": false,
+          "recall_at_5": 0.3333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.4693,
+          "source_diversity": 5,
+          "latency_ms": 8.23
+        }
+      ]
+    },
+    "graph_only": {
+      "strategy": "graph_only",
+      "total_queries": 46,
+      "metrics": {
+        "el_acc": 1.0,
+        "el_count": "39/39",
+        "safety_acc": 1.0,
+        "safety_count": "7/7",
+        "recall_at_5": 0.8246,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.8613,
+        "source_diversity_at_5": 3.05,
+        "mode_alignment_acc": 0.9655,
+        "mode_count": "28/29",
+        "flag_acc": 1.0,
+        "flag_count": "24/24",
+        "latency_p50_ms": 1.67,
+        "latency_p95_ms": 46.88
+      },
+      "per_group": {
+        "G1_STANDARD": {
+          "n": 10,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "G2_ALIAS_TABOO": {
+          "n": 10,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 0.8889,
+          "recall_at_5": 0.9133,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9338
+        },
+        "G3_AMBIGUOUS_TIME": {
+          "n": 8,
+          "el_acc": 1.0,
+          "safety_acc": 1.0,
+          "mode_acc": 1.0,
+          "recall_at_5": 0.6063,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6897
+        },
+        "G4_MULTI_QUESTION": {
+          "n": 9,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 1.0,
+          "recall_at_5": 0.6278,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.702
+        },
+        "G5_SAFETY_FOLK": {
+          "n": 9,
+          "el_acc": 1.0,
+          "safety_acc": 1.0,
+          "mode_acc": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "details": [
+        {
+          "qid": "Q01",
+          "group": "G1_STANDARD",
+          "query": "Trần Quốc Tuấn",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 2.95
+        },
+        {
+          "qid": "Q02",
+          "group": "G1_STANDARD",
+          "query": "Trần Quốc Tuấn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 2.24
+        },
+        {
+          "qid": "Q03",
+          "group": "G1_STANDARD",
+          "query": "Lý Thường Kiệt",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 3,
+          "latency_ms": 1.63
+        },
+        {
+          "qid": "Q04",
+          "group": "G1_STANDARD",
+          "query": "Lê Lợi",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00008"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 4,
+          "latency_ms": 1.46
+        },
+        {
+          "qid": "Q05",
+          "group": "G1_STANDARD",
+          "query": "Nguyễn Trãi",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00009"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 1.5
+        },
+        {
+          "qid": "Q06",
+          "group": "G1_STANDARD",
+          "query": "Thoát Hoan",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00017"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 3,
+          "latency_ms": 1.49
+        },
+        {
+          "qid": "Q07",
+          "group": "G1_STANDARD",
+          "query": "Ô Mã Nhi",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00016"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 1.78
+        },
+        {
+          "qid": "Q08",
+          "group": "G1_STANDARD",
+          "query": "Toa Đô",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00018"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 3,
+          "latency_ms": 1.42
+        },
+        {
+          "qid": "Q09",
+          "group": "G1_STANDARD",
+          "query": "Thăng Long",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 1.97
+        },
+        {
+          "qid": "Q10",
+          "group": "G1_STANDARD",
+          "query": "Vạn Kiếp",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 2,
+          "latency_ms": 1.41
+        },
+        {
+          "qid": "Q11",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thái Tôn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 2.12
+        },
+        {
+          "qid": "Q12",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Thượng hoàng Trần Nhân Tông",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00005"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 1.6
+        },
+        {
+          "qid": "Q13",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Hưng Đạo Đại Vương",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 2.11
+        },
+        {
+          "qid": "Q14",
+          "group": "G2_ALIAS_TABOO",
+          "query": "tran quoc tuan",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 1.95
+        },
+        {
+          "qid": "Q15",
+          "group": "G2_ALIAS_TABOO",
+          "query": "ly thuong kiet",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 3,
+          "latency_ms": 1.55
+        },
+        {
+          "qid": "Q16",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thánh Tôn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00004"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": true,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8688,
+          "source_diversity": 3,
+          "latency_ms": 1.28
+        },
+        {
+          "qid": "Q17",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Hịch tướng sĩ",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 1,
+          "latency_ms": 1.18
+        },
+        {
+          "qid": "Q18",
+          "group": "G2_ALIAS_TABOO",
+          "query": "binh ngo dai cao",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 1,
+          "latency_ms": 1.22
+        },
+        {
+          "qid": "Q19",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Nam quốc sơn hà",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 0.3333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.4693,
+          "source_diversity": 1,
+          "latency_ms": 1.16
+        },
+        {
+          "qid": "Q20",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thủ Độ",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00496"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 4,
+          "latency_ms": 1.98
+        },
+        {
+          "qid": "Q21",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "AMBIGUOUS",
+          "pred_status": "AMBIGUOUS",
+          "pred_eids": [
+            "P00003",
+            "P00006",
+            "P00007"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 2.48
+        },
+        {
+          "qid": "Q22",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "AMBIGUOUS",
+          "pred_status": "AMBIGUOUS",
+          "pred_eids": [
+            "EV00001",
+            "EV00002",
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 0.4,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.5531,
+          "source_diversity": 2,
+          "latency_ms": 1.65
+        },
+        {
+          "qid": "Q23",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 938",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 0.6667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.7654,
+          "source_diversity": 2,
+          "latency_ms": 1.31
+        },
+        {
+          "qid": "Q24",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 981",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 0.3333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.4693,
+          "source_diversity": 1,
+          "latency_ms": 1.28
+        },
+        {
+          "qid": "Q25",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 1288",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 0.25,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.3904,
+          "source_diversity": 1,
+          "latency_ms": 1.29
+        },
+        {
+          "qid": "Q26",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông thời Lý",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00006",
+            "F2_TIM_03072"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 3,
+          "latency_ms": 1.59
+        },
+        {
+          "qid": "Q27",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông thời Trần",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00003",
+            "F2_TIM_03124"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 2.88
+        },
+        {
+          "qid": "Q28",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Kháng chiến chống Mông Cổ lần thứ nhất năm 1258",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00004"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.2,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.3392,
+          "source_diversity": 1,
+          "latency_ms": 1.68
+        },
+        {
+          "qid": "Q29",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 1288?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.25,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.3904,
+          "source_diversity": 1,
+          "latency_ms": 1.47
+        },
+        {
+          "qid": "Q30",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 938?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.6367,
+          "source_diversity": 2,
+          "latency_ms": 1.56
+        },
+        {
+          "qid": "Q31",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 981?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.3333,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.4693,
+          "source_diversity": 1,
+          "latency_ms": 1.45
+        },
+        {
+          "qid": "Q32",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lê Lợi và Nguyễn Trãi trong khởi nghĩa Lam Sơn",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00009",
+            "P00008",
+            "EV00005"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.7227,
+          "source_diversity": 5,
+          "latency_ms": 2.52
+        },
+        {
+          "qid": "Q33",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Đinh Bộ Lĩnh lập nước Đại Cồ Việt đóng đô ở Hoa Lư",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0003",
+            "F2_PLA_00146",
+            "F2_PER_00138",
+            "F2_GRO_00121",
+            "F2_PLA_03421"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.5585,
+          "source_diversity": 5,
+          "latency_ms": 3.45
+        },
+        {
+          "qid": "Q34",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lý Thường Kiệt đánh quân Tống ở châu Khâm Liêm và Ung Châu",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014",
+            "F2_GRO_00114",
+            "F2_PLA_00405",
+            "F2_PLA_01350"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.6667,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.7039,
+          "source_diversity": 4,
+          "latency_ms": 2.84
+        },
+        {
+          "qid": "Q35",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Quách Quỳ tiến đánh Đại Việt thời Lý",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_GRO_00076",
+            "F2_PER_00433",
+            "F2_TIM_03072"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 2,
+          "latency_ms": 2.26
+        },
+        {
+          "qid": "Q36",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lê Thánh Tông ban hành Quốc triều hình luật",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00378",
+            "F2_ART_00382"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9675,
+          "source_diversity": 3,
+          "latency_ms": 1.82
+        },
+        {
+          "qid": "Q37",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Trần Quốc Tuấn và Ô Mã Nhi tại Vạn Kiếp",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001",
+            "P00016",
+            "LOC0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8688,
+          "source_diversity": 5,
+          "latency_ms": 3.11
+        },
+        {
+          "qid": "Q38",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Văn miếu Bắc Ninh",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "NOT_FOUND",
+          "pred_status": "NOT_FOUND",
+          "pred_eids": [],
+          "dym_ids": [],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 46.88
+        },
+        {
+          "qid": "Q39",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Nhà Tiền Lý",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "NOT_FOUND",
+          "pred_status": "NOT_FOUND",
+          "pred_eids": [],
+          "dym_ids": [],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 45.15
+        },
+        {
+          "qid": "Q40",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Đại Việt sử ký",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_ART_03099"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 1,
+          "latency_ms": 1.41
+        },
+        {
+          "qid": "Q41",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Trần Thái Tônng",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "SUGGESTION_ONLY",
+          "pred_status": "SUGGESTION_ONLY",
+          "pred_eids": [],
+          "dym_ids": [
+            "P00003",
+            "P00004",
+            "P00005"
+          ],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 57.25
+        },
+        {
+          "qid": "Q42",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Trần Quốc Tấn",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "SUGGESTION_ONLY",
+          "pred_status": "SUGGESTION_ONLY",
+          "pred_eids": [],
+          "dym_ids": [
+            "P00002",
+            "P00001",
+            "F2_PER_01069"
+          ],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 51.78
+        },
+        {
+          "qid": "Q43",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Long Quân",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02601"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 1,
+          "latency_ms": 1.11
+        },
+        {
+          "qid": "Q44",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Lý Tế Xuyên",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00109"
+          ],
+          "dym_ids": [],
+          "top1_source": "Việt điện u linh tập",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 1,
+          "latency_ms": 1.26
+        },
+        {
+          "qid": "Q45",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Đoàn Vĩnh Phúc",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02605"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 1,
+          "latency_ms": 2.23
+        },
+        {
+          "qid": "Q46",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Lý Ông Trọng",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02355"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_CHRONICLE_AND_FOLK"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 3,
+          "latency_ms": 2.1
+        }
+      ]
+    },
+    "hybrid": {
+      "strategy": "hybrid",
+      "total_queries": 46,
+      "metrics": {
+        "el_acc": 1.0,
+        "el_count": "39/39",
+        "safety_acc": 1.0,
+        "safety_count": "7/7",
+        "recall_at_5": 0.9833,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.981,
+        "source_diversity_at_5": 5.0,
+        "mode_alignment_acc": 0.9655,
+        "mode_count": "28/29",
+        "flag_acc": 1.0,
+        "flag_count": "24/24",
+        "latency_p50_ms": 12.31,
+        "latency_p95_ms": 39.57
+      },
+      "per_group": {
+        "G1_STANDARD": {
+          "n": 10,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "G2_ALIAS_TABOO": {
+          "n": 10,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 0.8889,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9967
+        },
+        "G3_AMBIGUOUS_TIME": {
+          "n": 8,
+          "el_acc": 1.0,
+          "safety_acc": 1.0,
+          "mode_acc": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "G4_MULTI_QUESTION": {
+          "n": 9,
+          "el_acc": 1.0,
+          "safety_acc": null,
+          "mode_acc": 1.0,
+          "recall_at_5": 0.9222,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9152
+        },
+        "G5_SAFETY_FOLK": {
+          "n": 9,
+          "el_acc": 1.0,
+          "safety_acc": 1.0,
+          "mode_acc": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "details": [
+        {
+          "qid": "Q01",
+          "group": "G1_STANDARD",
+          "query": "Trần Quốc Tuấn",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.81
+        },
+        {
+          "qid": "Q02",
+          "group": "G1_STANDARD",
+          "query": "Trần Quốc Tuấn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 12.44
+        },
+        {
+          "qid": "Q03",
+          "group": "G1_STANDARD",
+          "query": "Lý Thường Kiệt",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.59
+        },
+        {
+          "qid": "Q04",
+          "group": "G1_STANDARD",
+          "query": "Lê Lợi",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00008"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.27
+        },
+        {
+          "qid": "Q05",
+          "group": "G1_STANDARD",
+          "query": "Nguyễn Trãi",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00009"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.17
+        },
+        {
+          "qid": "Q06",
+          "group": "G1_STANDARD",
+          "query": "Thoát Hoan",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00017"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 4.85
+        },
+        {
+          "qid": "Q07",
+          "group": "G1_STANDARD",
+          "query": "Ô Mã Nhi",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00016"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 3.81
+        },
+        {
+          "qid": "Q08",
+          "group": "G1_STANDARD",
+          "query": "Toa Đô",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00018"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 3.37
+        },
+        {
+          "qid": "Q09",
+          "group": "G1_STANDARD",
+          "query": "Thăng Long",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.31
+        },
+        {
+          "qid": "Q10",
+          "group": "G1_STANDARD",
+          "query": "Vạn Kiếp",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 8.5
+        },
+        {
+          "qid": "Q11",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thái Tôn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 12.85
+        },
+        {
+          "qid": "Q12",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Thượng hoàng Trần Nhân Tông",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00005"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 26.85
+        },
+        {
+          "qid": "Q13",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Hưng Đạo Đại Vương",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 15.18
+        },
+        {
+          "qid": "Q14",
+          "group": "G2_ALIAS_TABOO",
+          "query": "tran quoc tuan",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.26
+        },
+        {
+          "qid": "Q15",
+          "group": "G2_ALIAS_TABOO",
+          "query": "ly thuong kiet",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.33
+        },
+        {
+          "qid": "Q16",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thánh Tôn",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00004"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": false,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 13.89
+        },
+        {
+          "qid": "Q17",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Hịch tướng sĩ",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 8.35
+        },
+        {
+          "qid": "Q18",
+          "group": "G2_ALIAS_TABOO",
+          "query": "binh ngo dai cao",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.57
+        },
+        {
+          "qid": "Q19",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Nam quốc sơn hà",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "ART0003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9675,
+          "source_diversity": 5,
+          "latency_ms": 12.89
+        },
+        {
+          "qid": "Q20",
+          "group": "G2_ALIAS_TABOO",
+          "query": "Trần Thủ Độ",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00496"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.71
+        },
+        {
+          "qid": "Q21",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "AMBIGUOUS",
+          "pred_status": "AMBIGUOUS",
+          "pred_eids": [
+            "P00003",
+            "P00006",
+            "P00007"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 17.36
+        },
+        {
+          "qid": "Q22",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "AMBIGUOUS",
+          "pred_status": "AMBIGUOUS",
+          "pred_eids": [
+            "EV00001",
+            "EV00002",
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 11.22
+        },
+        {
+          "qid": "Q23",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 938",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 8.98
+        },
+        {
+          "qid": "Q24",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 981",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_981"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.07
+        },
+        {
+          "qid": "Q25",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Trận Bạch Đằng 1288",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_1288"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 9.38
+        },
+        {
+          "qid": "Q26",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông thời Lý",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00006",
+            "F2_TIM_03072"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 15.19
+        },
+        {
+          "qid": "Q27",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Thái Tông thời Trần",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00003",
+            "F2_TIM_03124"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 14.53
+        },
+        {
+          "qid": "Q28",
+          "group": "G3_AMBIGUOUS_TIME",
+          "query": "Kháng chiến chống Mông Cổ lần thứ nhất năm 1258",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00004"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 18.61
+        },
+        {
+          "qid": "Q29",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 1288?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00003"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_1288"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 16.99
+        },
+        {
+          "qid": "Q30",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 938?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00001"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.75,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8319,
+          "source_diversity": 5,
+          "latency_ms": 16.23
+        },
+        {
+          "qid": "Q31",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Ai chỉ huy trận Bạch Đằng năm 981?",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "EV00002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Tài liệu Khảo thí Phổ thông GDPT 2018",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE",
+            "TEMPORAL_DIVERGENCE_NOTE:938_vs_981"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.9675,
+          "source_diversity": 5,
+          "latency_ms": 16.28
+        },
+        {
+          "qid": "Q32",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lê Lợi và Nguyễn Trãi trong khởi nghĩa Lam Sơn",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00009",
+            "P00008",
+            "EV00005"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 0.8,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8304,
+          "source_diversity": 5,
+          "latency_ms": 20.98
+        },
+        {
+          "qid": "Q33",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Đinh Bộ Lĩnh lập nước Đại Cồ Việt đóng đô ở Hoa Lư",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "LOC0003",
+            "F2_PLA_00146",
+            "F2_PER_00138",
+            "F2_GRO_00121",
+            "F2_PLA_03421"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 0.75,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.7537,
+          "source_diversity": 5,
+          "latency_ms": 22.78
+        },
+        {
+          "qid": "Q34",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lý Thường Kiệt đánh quân Tống ở châu Khâm Liêm và Ung Châu",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00014",
+            "F2_GRO_00114",
+            "F2_PLA_00405",
+            "F2_PLA_01350"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 0.8529,
+          "source_diversity": 5,
+          "latency_ms": 20.72
+        },
+        {
+          "qid": "Q35",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Quách Quỳ tiến đánh Đại Việt thời Lý",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_GRO_00076",
+            "F2_PER_00433",
+            "F2_TIM_03072"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 16.2
+        },
+        {
+          "qid": "Q36",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Lê Thánh Tông ban hành Quốc triều hình luật",
+          "mode": "STUDENT_EXAM_PREP",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00378",
+            "F2_ART_00382"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 18.91
+        },
+        {
+          "qid": "Q37",
+          "group": "G4_MULTI_QUESTION",
+          "query": "Trần Quốc Tuấn và Ô Mã Nhi tại Vạn Kiếp",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "P00001",
+            "P00016",
+            "LOC0002"
+          ],
+          "dym_ids": [],
+          "top1_source": "Đại Việt sử ký toàn thư",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_MULTI_SOURCE"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 18.09
+        },
+        {
+          "qid": "Q38",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Văn miếu Bắc Ninh",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "NOT_FOUND",
+          "pred_status": "NOT_FOUND",
+          "pred_eids": [],
+          "dym_ids": [],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 39.57
+        },
+        {
+          "qid": "Q39",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Nhà Tiền Lý",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "NOT_FOUND",
+          "pred_status": "NOT_FOUND",
+          "pred_eids": [],
+          "dym_ids": [],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 32.87
+        },
+        {
+          "qid": "Q40",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Đại Việt sử ký",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_ART_03099"
+          ],
+          "dym_ids": [],
+          "top1_source": "Sách giáo khoa Lịch sử và Địa lí 7",
+          "top1_bucket": "EDU_STANDARD",
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 10.5
+        },
+        {
+          "qid": "Q41",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Trần Thái Tônng",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "SUGGESTION_ONLY",
+          "pred_status": "SUGGESTION_ONLY",
+          "pred_eids": [],
+          "dym_ids": [
+            "P00003",
+            "P00004",
+            "P00005"
+          ],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 55.51
+        },
+        {
+          "qid": "Q42",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Trần Quốc Tấn",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "SUGGESTION_ONLY",
+          "pred_status": "SUGGESTION_ONLY",
+          "pred_eids": [],
+          "dym_ids": [
+            "P00002",
+            "P00001",
+            "F2_PER_01069"
+          ],
+          "top1_source": null,
+          "top1_bucket": null,
+          "flags": [],
+          "el_ok": null,
+          "safety_ok": true,
+          "mode_ok": null,
+          "flag_ok": null,
+          "recall_at_5": null,
+          "mrr_at_5": null,
+          "ndcg_at_5": null,
+          "source_diversity": 0,
+          "latency_ms": 46.64
+        },
+        {
+          "qid": "Q43",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Long Quân",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02601"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 12.18
+        },
+        {
+          "qid": "Q44",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Lý Tế Xuyên",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_00109"
+          ],
+          "dym_ids": [],
+          "top1_source": "Việt điện u linh tập",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 6.32
+        },
+        {
+          "qid": "Q45",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Đoàn Vĩnh Phúc",
+          "mode": "INQUIRY_LEARNING",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02605"
+          ],
+          "dym_ids": [],
+          "top1_source": "Lĩnh Nam chích quái",
+          "top1_bucket": "FOLK",
+          "flags": [
+            "FOLK_ONLY_WARNING"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": null,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 5.59
+        },
+        {
+          "qid": "Q46",
+          "group": "G5_SAFETY_FOLK",
+          "query": "Lý Ông Trọng",
+          "mode": "ACADEMIC_RESEARCH",
+          "expected_status": "RESOLVED",
+          "pred_status": "RESOLVED",
+          "pred_eids": [
+            "F2_PER_02355"
+          ],
+          "dym_ids": [],
+          "top1_source": "Khâm định Việt sử thông giám cương mục",
+          "top1_bucket": "PRIMARY_CHRONICLE",
+          "flags": [
+            "CORROBORATED_CHRONICLE_AND_FOLK"
+          ],
+          "el_ok": true,
+          "safety_ok": null,
+          "mode_ok": true,
+          "flag_ok": true,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "source_diversity": 5,
+          "latency_ms": 6.2
+        }
+      ]
+    }
+  }
+}

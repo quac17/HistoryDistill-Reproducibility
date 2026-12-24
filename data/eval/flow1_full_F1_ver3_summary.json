@@ -1,0 +1,56 @@
+{
+  "version": "F1_ver3",
+  "model_choice": "v10_al",
+  "min_rel_prob": 0.75,
+  "preload_seed_200": false,
+  "total_chunks_processed": 598,
+  "schema_conformance_rate": 0.0117,
+  "schema_ok_chunks": "7/598",
+  "verified_entities_total": 7379,
+  "verified_relations_total": 3020,
+  "hitl_chunks_count": 310,
+  "rolling_kb_final": {
+    "unique_entities": 3895,
+    "unique_relations": 2855
+  },
+  "routing": {
+    "fast_path_entities": 4208,
+    "arbiter_entities": 3451,
+    "hitl_entities": 465,
+    "fast_path_relations": 659,
+    "arbiter_relations": 3347,
+    "hitl_relations": 0,
+    "rejected_relations": 275,
+    "fast_path_entity_rate": 0.518,
+    "fast_path_relation_rate": 0.1539
+  },
+  "arbiter": {
+    "arbiter_chunks_called": 571,
+    "arbiter_accepted": 4516,
+    "arbiter_fixed": 1023,
+    "arbiter_rejected": 1136,
+    "arbiter_uncertain": 19,
+    "arbiter_fix_quarantined": 111,
+    "api_errors": 0,
+    "usage": {
+      "prompt_tokens": 2926261,
+      "completion_tokens": 428125,
+      "thinking_tokens": 0,
+      "total_tokens": 3354386
+    }
+  },
+  "chunks_by_source": {
+    "Đại Việt thông sử": 107,
+    "Sách giáo khoa Lịch sử và Địa lí 7": 93,
+    "Việt Nam sử lược": 30,
+    "Khâm định Việt sử thông giám cương mục": 71,
+    "An Nam chí lược": 35,
+    "Việt điện u linh tập": 8,
+    "Tài liệu Khảo thí Phổ thông GDPT 2018": 4,
+    "Đại Việt sử ký toàn thư": 139,
+    "Đại Việt sử lược": 25,
+    "Lam Sơn thực lục": 35,
+    "Lĩnh Nam chích quái": 8,
+    "Sách giáo khoa Lịch sử và Địa lí 8": 43
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "input_file": "D:\\Ths\\Do an backup\\DoAn\\HistoricalKnowledgeDatabase\\data\\eval\\flow1_history\\F1_ver3_full_598\\flow1_full_F1_ver3_verified.jsonl",
+  "total_input_chunks": 598,
+  "ingested_chunks": 348,
+  "skipped_chunks": 250,
+  "error_chunks_count": 0,
+  "error_chunks_sample": [],
+  "entities_processed": 1360,
+  "relations_processed": 273,
+  "flagged_mentions": 1682,
+  "sources_dual_axis_updated": 23,
+  "elapsed_s": 107.37,
+  "db_before": {
+    "source_documents": 23,
+    "raw_documents": 250,
+    "dim_entities": 822,
+    "entity_aliases": 1189,
+    "entity_relations": 581,
+    "unresolved_mentions": 1838,
+    "graph_sync_outbox": 248,
+    "outbox_pending_or_failed": 0,
+    "neo4j_nodes": 809,
+    "neo4j_rels": 581
+  },
+  "db_after": {
+    "source_documents": 23,
+    "raw_documents": 598,
+    "dim_entities": 1109,
+    "entity_aliases": 1833,
+    "entity_relations": 796,
+    "unresolved_mentions": 3520,
+    "graph_sync_outbox": 565,
+    "outbox_pending_or_failed": 0,
+    "neo4j_nodes": 1096,
+    "neo4j_rels": 796
+  }
+}

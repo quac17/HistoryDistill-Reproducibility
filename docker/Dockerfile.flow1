@@ -1,0 +1,31 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    TRANSFORMERS_OFFLINE=1 \
+    HF_HUB_OFFLINE=1
+
+WORKDIR /app
+
+# Cai PyTorch CPU on dinh tren Linux (khong dinh loi DLL Windows) + transformers + google-auth (Vertex ADC)
+COPY requirements.txt /app/requirements.txt
+RUN pip install --upgrade pip && \
+    pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu && \
+    pip install "transformers>=4.44,<4.50" "scikit-learn>=1.5" "numpy>=1.26,<2.2" "google-auth>=2.35" "requests>=2.32" && \
+    pip install -r /app/requirements.txt
+
+COPY api /app/api
+COPY cypher /app/cypher
+COPY eval /app/eval
+COPY pipeline /app/pipeline
+COPY prompts /app/prompts
+COPY schema /app/schema
+COPY scripts /app/scripts
+COPY services /app/services
+COPY sql /app/sql
+COPY .env.example /app/.env.example
+
+EXPOSE 8000
+
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]

@@ -1,0 +1,114 @@
+{
+  "version": "V11",
+  "dataset_version": "splits_v11_reannotated (Re-HistoryDistill v2)",
+  "date": "2026-12-16",
+  "backbone": "vinai/phobert-base-v2",
+  "hardware": "Google Colab GPU Tesla T4",
+  "source_notebook": "DoAn/HistoricalKnowledgeDatabase/notebooks/colab_v11_train_478.ipynb",
+  "note": "Tổng hợp chính xác từ log huấn luyện 3 seeds trên Colab; sẽ bổ sung thêm per-class metrics và E2E Hallucination khi tải v11_gate_seed2026_report.json & v11_seeds_42_123_report.json từ Drive về thư mục này.",
+  "splits": {
+    "train": { "chunks": 478, "entities": 5589, "relations": 3211, "schema_ok": 478 },
+    "eval": { "chunks": 60, "entities": 625, "relations": 255, "schema_ok": 60 },
+    "test_v2": { "chunks": 60, "entities": 802, "relations": 404, "schema_ok": 60 }
+  },
+  "hyperparameters": {
+    "seeds": [42, 123, 2026],
+    "ner_epochs": 15,
+    "re_epochs": 10,
+    "batch_size": 8,
+    "neg_ratio": 2.0,
+    "focal_gamma": 2.0,
+    "lr_ner": 4e-05,
+    "lr_re": 2e-05,
+    "use_crf": true,
+    "use_gazetteer": false,
+    "use_vncorenlp": false,
+    "use_pyvi": false,
+    "freeze_layers_ner": 0,
+    "freeze_layers_re": 6,
+    "select_re_by_f1": true,
+    "use_tiered_re_threshold": true,
+    "tail_count_cutoff": 30,
+    "max_located_in_char_dist": 220
+  },
+  "runtime_sec": {
+    "seed_2026_gate": 2205.9,
+    "seeds_42_123": 4081.8,
+    "total_3_seeds": 6287.7
+  },
+  "best_seed_by_metric": {
+    "ner_strict_f1": 2026,
+    "ner_relaxed_f1": 42,
+    "e2e_re_micro_f1": 42,
+    "oracle_re_micro_f1": 42,
+    "oracle_re_macro_f1": 42,
+    "lowest_oracle_hallucination": 2026
+  },
+  "test_v2_aggregate": {
+    "ner_strict_f1": { "mean": 0.6513, "std": 0.0115 },
+    "ner_relaxed_f1": { "mean": 0.6902, "std": 0.0154 },
+    "e2e_re_micro_f1": { "mean": 0.173, "std": 0.0188 },
+    "oracle_re_micro_f1": { "mean": 0.4817, "std": 0.0236 },
+    "oracle_re_macro_f1": { "mean": 0.4125, "std": 0.0281 },
+    "oracle_re_hallucination_rate": { "mean": 0.0972, "std": 0.021 },
+    "schema_conformance_rate": { "mean": 1.0, "std": 0.0 }
+  },
+  "matrix_2x2_verified_on_colab": {
+    "v10_al_seed2026": {
+      "test_v1": { "ner_strict_f1": 0.55, "ner_relaxed_f1": 0.583, "e2e_re_micro_f1": 0.1287, "oracle_re_micro_f1": 0.3914, "oracle_re_macro_f1": 0.3449, "e2e_hallucination_rate": 0.5928, "oracle_hallucination_rate": 0.0529 },
+      "test_v2": { "ner_strict_f1": 0.6552, "ner_relaxed_f1": 0.6878, "e2e_re_micro_f1": 0.2075, "oracle_re_micro_f1": 0.4875, "oracle_re_macro_f1": 0.4148, "e2e_hallucination_rate": 0.4589, "oracle_hallucination_rate": 0.0788 }
+    },
+    "v11_seed2026": {
+      "test_v1": { "ner_strict_f1": 0.5545, "ner_relaxed_f1": 0.5928, "e2e_re_micro_f1": 0.1279, "oracle_re_micro_f1": 0.4173, "oracle_re_macro_f1": 0.361, "e2e_hallucination_rate": 0.593, "oracle_hallucination_rate": 0.0432 },
+      "test_v2": { "ner_strict_f1": 0.6604, "ner_relaxed_f1": 0.6971, "e2e_re_micro_f1": 0.1761, "oracle_re_micro_f1": 0.4926, "oracle_re_macro_f1": 0.4255, "e2e_hallucination_rate": 0.4689, "oracle_hallucination_rate": 0.0815 }
+    },
+    "v11_3seed_mean_std": {
+      "test_v1": { "ner_strict_f1": "54.36% ± 1.21%", "ner_relaxed_f1": "58.28% ± 1.64%", "e2e_re_micro_f1": "12.91% ± 0.49%", "oracle_re_micro_f1": "44.95% ± 2.79%", "oracle_re_macro_f1": "39.42% ± 2.87%", "e2e_hallucination_rate": "61.38% ± 1.93%" },
+      "test_v2": { "ner_strict_f1": "65.13% ± 1.15%", "ner_relaxed_f1": "69.02% ± 1.54%", "e2e_re_micro_f1": "17.71% ± 1.25%", "oracle_re_micro_f1": "49.17% ± 0.66%", "oracle_re_macro_f1": "42.04% ± 1.47%", "e2e_hallucination_rate": "49.85% ± 2.74%" }
+    }
+  },
+  "runs_compact": [
+    {
+      "seed": 42,
+      "ner_best_epoch": 6,
+      "ner_best_val_loss": 0.6123,
+      "re_best_epoch": 8,
+      "re_best_val_pos_f1": 57.81,
+      "test_ner_strict": 65.51,
+      "test_ner_relaxed": 70.09,
+      "test_e2e_re": 19.01,
+      "test_oracle_re_micro": 49.79,
+      "test_oracle_re_macro": 43.18,
+      "test_oracle_halluc": 12.1,
+      "schema_conformance_rate": 100.0
+    },
+    {
+      "seed": 123,
+      "ner_best_epoch": 5,
+      "ner_best_val_loss": 0.6226,
+      "re_best_epoch": 2,
+      "re_best_val_pos_f1": 55.87,
+      "test_ner_strict": 63.83,
+      "test_ner_relaxed": 67.25,
+      "test_e2e_re": 15.29,
+      "test_oracle_re_micro": 45.46,
+      "test_oracle_re_macro": 38.03,
+      "test_oracle_halluc": 8.91,
+      "schema_conformance_rate": 100.0
+    },
+    {
+      "seed": 2026,
+      "ner_best_epoch": 6,
+      "ner_best_val_loss": 0.5917,
+      "re_best_epoch": 6,
+      "re_best_val_pos_f1": 60.17,
+      "test_ner_strict": 66.04,
+      "test_ner_relaxed": 69.71,
+      "test_e2e_re": 17.61,
+      "test_oracle_re_micro": 49.26,
+      "test_oracle_re_macro": 42.55,
+      "test_oracle_halluc": 8.15,
+      "schema_conformance_rate": 100.0
+    }
+  ]
+}

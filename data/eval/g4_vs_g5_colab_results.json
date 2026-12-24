@@ -1,0 +1,507 @@
+{
+  "gpu": "Tesla T4",
+  "dataset": {
+    "train_base": 2219,
+    "mined_hard_negatives": 114,
+    "train_g5": 2333,
+    "eval": 437,
+    "test": 413
+  },
+  "timing": {
+    "g4_train_seconds": 97.84,
+    "g5_train_seconds": 112.65,
+    "total_runtime_sec": 269.55
+  },
+  "test_comparison": {
+    "G2_roc_whitelist": {
+      "threshold": 0.85,
+      "precision": 98.46,
+      "recall": 90.78,
+      "f1": 94.46,
+      "false_merge_rate": 1.54,
+      "roc_auc": 96.66,
+      "tp": 128,
+      "fp": 2,
+      "fn": 13,
+      "tn": 270,
+      "by_category": {
+        "canonical_surface": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "cross_entity_negative": {
+          "n": 144,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "hard_negative_sibling": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "modifier_conflict_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "near_name_confusable_negative": {
+          "n": 4,
+          "acc": 75.0,
+          "fp": 1,
+          "fn": 0
+        },
+        "ocr_typo_or_bare_noun": {
+          "n": 5,
+          "acc": 80.0,
+          "fp": 1,
+          "fn": 0
+        },
+        "polyonymy_title": {
+          "n": 64,
+          "acc": 93.75,
+          "fp": 0,
+          "fn": 4
+        },
+        "posthumous_commemoration": {
+          "n": 3,
+          "acc": 66.67,
+          "fp": 0,
+          "fn": 1
+        },
+        "real_chunk_alias": {
+          "n": 12,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_exact": {
+          "n": 35,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_negative": {
+          "n": 94,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "temporal_homonym": {
+          "n": 9,
+          "acc": 77.78,
+          "fp": 0,
+          "fn": 2
+        },
+        "temporal_homonym_negative": {
+          "n": 17,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "unseen_alias_holdout": {
+          "n": 6,
+          "acc": 0.0,
+          "fp": 0,
+          "fn": 6
+        }
+      }
+    },
+    "G5_analytical_idf_no_whitelist": {
+      "threshold": 0.72,
+      "precision": 96.27,
+      "recall": 91.49,
+      "f1": 93.82,
+      "false_merge_rate": 3.73,
+      "roc_auc": 96.74,
+      "tp": 129,
+      "fp": 5,
+      "fn": 12,
+      "tn": 267,
+      "by_category": {
+        "canonical_surface": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "cross_entity_negative": {
+          "n": 144,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "hard_negative_sibling": {
+          "n": 8,
+          "acc": 75.0,
+          "fp": 2,
+          "fn": 0
+        },
+        "modifier_conflict_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "near_name_confusable_negative": {
+          "n": 4,
+          "acc": 75.0,
+          "fp": 1,
+          "fn": 0
+        },
+        "ocr_typo_or_bare_noun": {
+          "n": 5,
+          "acc": 80.0,
+          "fp": 1,
+          "fn": 0
+        },
+        "polyonymy_title": {
+          "n": 64,
+          "acc": 93.75,
+          "fp": 0,
+          "fn": 4
+        },
+        "posthumous_commemoration": {
+          "n": 3,
+          "acc": 66.67,
+          "fp": 0,
+          "fn": 1
+        },
+        "real_chunk_alias": {
+          "n": 12,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_exact": {
+          "n": 35,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_negative": {
+          "n": 94,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "temporal_homonym": {
+          "n": 9,
+          "acc": 88.89,
+          "fp": 0,
+          "fn": 1
+        },
+        "temporal_homonym_negative": {
+          "n": 17,
+          "acc": 94.12,
+          "fp": 1,
+          "fn": 0
+        },
+        "unseen_alias_holdout": {
+          "n": 6,
+          "acc": 0.0,
+          "fp": 0,
+          "fn": 6
+        }
+      }
+    },
+    "G4_phobert_no_hard_mining": {
+      "threshold": 0.7,
+      "precision": 98.53,
+      "recall": 95.04,
+      "f1": 96.75,
+      "false_merge_rate": 1.47,
+      "roc_auc": 97.05,
+      "tp": 134,
+      "fp": 2,
+      "fn": 7,
+      "tn": 270,
+      "by_category": {
+        "canonical_surface": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "cross_entity_negative": {
+          "n": 144,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "hard_negative_sibling": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "modifier_conflict_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "near_name_confusable_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "ocr_typo_or_bare_noun": {
+          "n": 5,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "polyonymy_title": {
+          "n": 64,
+          "acc": 93.75,
+          "fp": 0,
+          "fn": 4
+        },
+        "posthumous_commemoration": {
+          "n": 3,
+          "acc": 33.33,
+          "fp": 0,
+          "fn": 2
+        },
+        "real_chunk_alias": {
+          "n": 12,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_exact": {
+          "n": 35,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_negative": {
+          "n": 94,
+          "acc": 97.87,
+          "fp": 2,
+          "fn": 0
+        },
+        "temporal_homonym": {
+          "n": 9,
+          "acc": 88.89,
+          "fp": 0,
+          "fn": 1
+        },
+        "temporal_homonym_negative": {
+          "n": 17,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "unseen_alias_holdout": {
+          "n": 6,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "G5_phobert_hard_mining_ditto_veto": {
+      "threshold": 0.5,
+      "precision": 98.54,
+      "recall": 95.74,
+      "f1": 97.12,
+      "false_merge_rate": 1.46,
+      "roc_auc": 97.1,
+      "tp": 135,
+      "fp": 2,
+      "fn": 6,
+      "tn": 270,
+      "by_category": {
+        "canonical_surface": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "cross_entity_negative": {
+          "n": 144,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "hard_negative_sibling": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "modifier_conflict_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "near_name_confusable_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "ocr_typo_or_bare_noun": {
+          "n": 5,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "polyonymy_title": {
+          "n": 64,
+          "acc": 93.75,
+          "fp": 0,
+          "fn": 4
+        },
+        "posthumous_commemoration": {
+          "n": 3,
+          "acc": 66.67,
+          "fp": 0,
+          "fn": 1
+        },
+        "real_chunk_alias": {
+          "n": 12,
+          "acc": 91.67,
+          "fp": 0,
+          "fn": 1
+        },
+        "real_chunk_exact": {
+          "n": 35,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_negative": {
+          "n": 94,
+          "acc": 97.87,
+          "fp": 2,
+          "fn": 0
+        },
+        "temporal_homonym": {
+          "n": 9,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "temporal_homonym_negative": {
+          "n": 17,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "unseen_alias_holdout": {
+          "n": 6,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "G5_hybrid_idf_roc_phobert": {
+      "threshold": 0.75,
+      "precision": 97.73,
+      "recall": 91.49,
+      "f1": 94.51,
+      "false_merge_rate": 2.27,
+      "roc_auc": 96.82,
+      "tp": 129,
+      "fp": 3,
+      "fn": 12,
+      "tn": 269,
+      "by_category": {
+        "canonical_surface": {
+          "n": 8,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "cross_entity_negative": {
+          "n": 144,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "hard_negative_sibling": {
+          "n": 8,
+          "acc": 75.0,
+          "fp": 2,
+          "fn": 0
+        },
+        "modifier_conflict_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "near_name_confusable_negative": {
+          "n": 4,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "ocr_typo_or_bare_noun": {
+          "n": 5,
+          "acc": 80.0,
+          "fp": 1,
+          "fn": 0
+        },
+        "polyonymy_title": {
+          "n": 64,
+          "acc": 93.75,
+          "fp": 0,
+          "fn": 4
+        },
+        "posthumous_commemoration": {
+          "n": 3,
+          "acc": 66.67,
+          "fp": 0,
+          "fn": 1
+        },
+        "real_chunk_alias": {
+          "n": 12,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_exact": {
+          "n": 35,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "real_chunk_negative": {
+          "n": 94,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "temporal_homonym": {
+          "n": 9,
+          "acc": 88.89,
+          "fp": 0,
+          "fn": 1
+        },
+        "temporal_homonym_negative": {
+          "n": 17,
+          "acc": 100.0,
+          "fp": 0,
+          "fn": 0
+        },
+        "unseen_alias_holdout": {
+          "n": 6,
+          "acc": 0.0,
+          "fp": 0,
+          "fn": 6
+        }
+      }
+    }
+  }
+}

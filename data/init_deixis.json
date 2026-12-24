@@ -1,0 +1,1004 @@
+{
+  "note": "Danh mục đại từ và từ chỉ trỏ. Không cấp mã chủ thể.",
+  "terms": [
+    {
+      "surface": "ông ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0001"
+    },
+    {
+      "surface": "bà ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0002"
+    },
+    {
+      "surface": "hắn ta",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0003"
+    },
+    {
+      "surface": "người ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0004"
+    },
+    {
+      "surface": "người đó",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0005"
+    },
+    {
+      "surface": "kẻ ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0006"
+    },
+    {
+      "surface": "kẻ đó",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0007"
+    },
+    {
+      "surface": "ngài ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0008"
+    },
+    {
+      "surface": "ngài",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0009"
+    },
+    {
+      "surface": "hắn",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0010"
+    },
+    {
+      "surface": "ông",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0011"
+    },
+    {
+      "surface": "bà",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0012"
+    },
+    {
+      "surface": "y",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0013"
+    },
+    {
+      "surface": "họ",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0014"
+    },
+    {
+      "surface": "chúng",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0015"
+    },
+    {
+      "surface": "chúng nó",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0016"
+    },
+    {
+      "surface": "y ta",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0017"
+    },
+    {
+      "surface": "gã ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0018"
+    },
+    {
+      "surface": "gã đó",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0019"
+    },
+    {
+      "surface": "gã",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0020"
+    },
+    {
+      "surface": "nàng ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0021"
+    },
+    {
+      "surface": "nàng",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0022"
+    },
+    {
+      "surface": "mụ ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0023"
+    },
+    {
+      "surface": "mụ",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0024"
+    },
+    {
+      "surface": "lão ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0025"
+    },
+    {
+      "surface": "lão",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0026"
+    },
+    {
+      "surface": "hắn này",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0027"
+    },
+    {
+      "surface": "ông này",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0028"
+    },
+    {
+      "surface": "bà này",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0029"
+    },
+    {
+      "surface": "người này",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0030"
+    },
+    {
+      "surface": "kẻ này",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0031"
+    },
+    {
+      "surface": "đấng ấy",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0032"
+    },
+    {
+      "surface": "bọn họ",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0033"
+    },
+    {
+      "surface": "bọn chúng",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0034"
+    },
+    {
+      "surface": "các ông",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0035"
+    },
+    {
+      "surface": "các bà",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0036"
+    },
+    {
+      "surface": "các vị",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0037"
+    },
+    {
+      "surface": "người kia",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0038"
+    },
+    {
+      "surface": "ông kia",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0039"
+    },
+    {
+      "surface": "bà kia",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0040"
+    },
+    {
+      "surface": "hắn kia",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0041"
+    },
+    {
+      "surface": "kẻ kia",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0042"
+    },
+    {
+      "surface": "y kia",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "resolve_unique",
+      "notes": "Đại từ người / xưng hô trỏ người",
+      "is_active": true,
+      "term_id": "DX0043"
+    },
+    {
+      "surface": "chàng",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Xưng hô ngôi thứ nhất hoặc văn chương; không nối tự động sang tiền đề câu trước",
+      "is_active": true,
+      "term_id": "DX0044"
+    },
+    {
+      "surface": "thiếp",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Xưng hô ngôi thứ nhất hoặc văn chương; không nối tự động sang tiền đề câu trước",
+      "is_active": true,
+      "term_id": "DX0045"
+    },
+    {
+      "surface": "ta",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Xưng hô ngôi thứ nhất hoặc văn chương; không nối tự động sang tiền đề câu trước",
+      "is_active": true,
+      "term_id": "DX0046"
+    },
+    {
+      "surface": "trẫm",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Xưng hô ngôi thứ nhất hoặc văn chương; không nối tự động sang tiền đề câu trước",
+      "is_active": true,
+      "term_id": "DX0047"
+    },
+    {
+      "surface": "quả nhân",
+      "word_class": "person_pronoun",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Xưng hô ngôi thứ nhất hoặc văn chương; không nối tự động sang tiền đề câu trước",
+      "is_active": true,
+      "term_id": "DX0048"
+    },
+    {
+      "surface": "thượng hoàng",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0049"
+    },
+    {
+      "surface": "hoàng thượng",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0050"
+    },
+    {
+      "surface": "bệ hạ",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0051"
+    },
+    {
+      "surface": "thái sư",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0052"
+    },
+    {
+      "surface": "quốc công",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0053"
+    },
+    {
+      "surface": "đức ông",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0054"
+    },
+    {
+      "surface": "vua",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0055"
+    },
+    {
+      "surface": "hoàng đế",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0056"
+    },
+    {
+      "surface": "thái hậu",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0057"
+    },
+    {
+      "surface": "hoàng hậu",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0058"
+    },
+    {
+      "surface": "thái tử",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0059"
+    },
+    {
+      "surface": "thế tử",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0060"
+    },
+    {
+      "surface": "đại vương",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0061"
+    },
+    {
+      "surface": "tiết chế",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0062"
+    },
+    {
+      "surface": "tướng quân",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0063"
+    },
+    {
+      "surface": "thừa tướng",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0064"
+    },
+    {
+      "surface": "tể tướng",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0065"
+    },
+    {
+      "surface": "thượng thư",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0066"
+    },
+    {
+      "surface": "đô đốc",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0067"
+    },
+    {
+      "surface": "thái úy",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0068"
+    },
+    {
+      "surface": "thái bảo",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0069"
+    },
+    {
+      "surface": "thái phó",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0070"
+    },
+    {
+      "surface": "quận công",
+      "word_class": "title",
+      "antecedent_kind": "person",
+      "resolution_policy": "always_flag",
+      "notes": "Tước hiệu dùng chung, chưa lọc một người theo mốc",
+      "is_active": true,
+      "term_id": "DX0071"
+    },
+    {
+      "surface": "nơi đây",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0072"
+    },
+    {
+      "surface": "tại đây",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0073"
+    },
+    {
+      "surface": "chốn này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0074"
+    },
+    {
+      "surface": "chốn ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0075"
+    },
+    {
+      "surface": "nơi ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0076"
+    },
+    {
+      "surface": "nơi đó",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0077"
+    },
+    {
+      "surface": "chỗ này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0078"
+    },
+    {
+      "surface": "chỗ ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0079"
+    },
+    {
+      "surface": "chỗ đó",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0080"
+    },
+    {
+      "surface": "đất này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0081"
+    },
+    {
+      "surface": "đất ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0082"
+    },
+    {
+      "surface": "vùng này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0083"
+    },
+    {
+      "surface": "vùng ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0084"
+    },
+    {
+      "surface": "xứ này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0085"
+    },
+    {
+      "surface": "xứ ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0086"
+    },
+    {
+      "surface": "bến này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0087"
+    },
+    {
+      "surface": "bến ấy",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0088"
+    },
+    {
+      "surface": "sông này",
+      "word_class": "place_deixis",
+      "antecedent_kind": "place",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ nơi",
+      "is_active": true,
+      "term_id": "DX0089"
+    },
+    {
+      "surface": "bấy giờ",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0090"
+    },
+    {
+      "surface": "năm ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0091"
+    },
+    {
+      "surface": "năm đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0092"
+    },
+    {
+      "surface": "lúc ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0093"
+    },
+    {
+      "surface": "lúc đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0094"
+    },
+    {
+      "surface": "khi ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0095"
+    },
+    {
+      "surface": "khi đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0096"
+    },
+    {
+      "surface": "thuở ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0097"
+    },
+    {
+      "surface": "thuở đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0098"
+    },
+    {
+      "surface": "lúc này",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0099"
+    },
+    {
+      "surface": "khi này",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0100"
+    },
+    {
+      "surface": "ngày ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0101"
+    },
+    {
+      "surface": "ngày đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0102"
+    },
+    {
+      "surface": "tháng ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0103"
+    },
+    {
+      "surface": "tháng đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0104"
+    },
+    {
+      "surface": "mùa ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0105"
+    },
+    {
+      "surface": "mùa đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0106"
+    },
+    {
+      "surface": "thời ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0107"
+    },
+    {
+      "surface": "thời đó",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0108"
+    },
+    {
+      "surface": "lúc bấy giờ",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0109"
+    },
+    {
+      "surface": "dạo ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0110"
+    },
+    {
+      "surface": "hồi ấy",
+      "word_class": "time_deixis",
+      "antecedent_kind": "time",
+      "resolution_policy": "resolve_unique",
+      "notes": "Từ chỉ lúc",
+      "is_active": true,
+      "term_id": "DX0111"
+    }
+  ]
+}
