@@ -1,6 +1,6 @@
 # HistoryDistill — Reproducibility Package
 
-Official companion reproducibility repository for the research *** (World Scientific Publishing):
+Official companion reproducibility repository for the research *** :
 
 > **A Hybrid Database and LLM Verification Framework for Modeling Vietnamese Historical Knowledge via the 5W1H Methodology**
 > Viet-Hoang Tran<sup>1,\*</sup>, Trung-Hieu Bui<sup>1</sup>
