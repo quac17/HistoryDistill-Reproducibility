@@ -3,9 +3,10 @@
 Official companion reproducibility repository for the research *** :
 
 > **A Hybrid Database and LLM Verification Framework for Modeling Vietnamese Historical Knowledge via the 5W1H Methodology**
-> Viet-Hoang Tran<sup>1,\*</sup>, Trung-Hieu Bui<sup>1</sup>
+> Viet-Hoang Tran<sup>1,\*</sup> ([ORCID: 0009-0008-2796-7787](https://orcid.org/0009-0008-2796-7787)), Trung-Hieu Bui<sup>1</sup>
 > <sup>1</sup> FPT School of Business & Technology (FSB), FPT University, Hanoi, Vietnam
 > <sup>\*</sup> Corresponding author: `viethoangtran171@gmail.com`
+> Repository: https://github.com/quac17/HistoryDistill-Reproducibility
 
 ---
 

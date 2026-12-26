@@ -1,0 +1,37 @@
+# Secrets & local environment
+.env
+*.env
+.hf.env
+credentials.json
+*service-account*.json
+
+# Python & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large model checkpoints, extracted weights & training outputs
+models/
+checkpoints/
+train_history/
+flow1_history/
+flow2_history/
+finetune_runs/
+runs/
+data-old/
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+*.joblib
+*.zip
+*logit_cache*
+phobert_raw_*.json
+.ipynb_checkpoints/
